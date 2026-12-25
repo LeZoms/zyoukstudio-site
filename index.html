@@ -1,32 +1,145 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Zyouk studio</title>
-    <style>
-      @font-face { font-family: Inter; src: url(mergeosaur/inter.woff2) format('woff2'); font-weight: 100 900; }
-      body { max-width: 680px; margin: 0 auto; padding: 24px 14px; background: #fdf1d3; color: #12393a; font: 500 16px/1.5 Inter, sans-serif; text-align: center; }
-      h1 { margin: 12px 0 28px; font-size: 30px; line-height: 1.2; }
-      h2 { margin: 12px 0 4px; font-size: 22px; line-height: 1.2; }
-      p { margin: 6px 0; }
-      footer { margin-top: 40px; font-size: 14px; }
-      a { color: #0b6b5c; }
-    </style>
-  </head>
-  <body>
-    <h1>Zyouk studio</h1>
-    <main>
-      <img src="mergeosaur/icone.png" alt="" width="144" height="144" />
-      <h2>Mergeosaur</h2>
-      <p><a href="mergeosaur/">Privacy policy</a> · <a href="mergeosaur/#fr" lang="fr">Confidentialité</a></p>
-      <img src="tribosaur/icon.webp" alt="" width="144" height="144" style="margin-top: 32px" />
-      <h2>Tribosaur: Idle Stone Age</h2>
-      <p><a href="tribosaur/" lang="fr">Confidentialité</a></p>
-    </main>
-    <footer>
-      <p><a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a></p>
-      <p><a href="https://lezoms.github.io/troopero-legal/mentions-legales/" lang="fr">Mentions légales</a></p>
-    </footer>
-  </body>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zyouk studio</title>
+<meta name="description" content="Troopero, Mergeosaur, Tribosaur : les jeux mobiles de Zyouk studio. The mobile games of Zyouk studio.">
+<meta property="og:title" content="Zyouk studio">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zyoukstudio.fr/">
+<meta property="og:image" content="https://zyoukstudio.fr/accueil/partage.jpg">
+<link rel="canonical" href="https://zyoukstudio.fr/">
+<link rel="icon" href="data:,">
+<link rel="preload" href="accueil/titres.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="accueil/pochoir.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+// Langue du navigateur, ou celle du lien (#fr, #en). Rien n'est enregistré.
+function langue(){const h=location.hash.slice(1);document.documentElement.lang=h==='fr'||h==='en'?h:/^fr/i.test(navigator.language)?'fr':'en'}
+langue();addEventListener('hashchange',langue)
+</script>
+<style>
+@font-face{font-family:Titres;src:url(accueil/titres.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Pochoir;src:url(accueil/pochoir.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;src:url(accueil/nunito.woff2) format("woff2");font-weight:600 800;font-display:swap}
+:root{--encre:#160c06;--creme:#fff3cf;--jaune:#ffc81e;color-scheme:light}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html[lang=fr] .e,html[lang=en] .f{display:none}
+body{font:600 18px/1.5 Nunito,system-ui,sans-serif;color:var(--encre);background:#fff;overflow-x:hidden;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:4px solid #2f8cf0;outline-offset:3px}
+h1,h2,h3,b{font-family:Pochoir,Impact,sans-serif;font-weight:400;line-height:1.1}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.tt{font:700 78px/1 Titres,Pochoir,sans-serif;letter-spacing:.04em;color:var(--jaune);paint-order:stroke fill;-webkit-text-stroke:.17em var(--encre)}
+.ba{height:30px;background:repeating-linear-gradient(-55deg,var(--encre) 0 22px,var(--jaune) 22px 44px);border:solid var(--encre);border-width:5px 0}
+.haut{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 32px}
+.haut h1{font-size:40px;line-height:1}
+.haut nav{display:flex;gap:26px}
+.haut a{font-size:17px;font-weight:800;padding:12px 0}
+.mo{display:grid;grid-template:390px 390px/minmax(0,1.9fr) minmax(0,1fr);gap:8px;background:var(--encre);border:solid var(--encre);border-width:8px 0}
+.mo>*{position:relative;overflow:hidden}
+.m1{--d:max(0px,calc(50% - 420px));grid-row:1/3;background:repeating-conic-gradient(from 4deg at 60% 46%,var(--jaune) 0 9deg,#ffb212 9deg 18deg)}
+.ecl{position:absolute;overflow:visible;width:760px;right:calc(var(--d) - 90px);top:-40px}
+.m1 picture{position:absolute}
+.sol{width:600px;right:var(--d);top:34px}
+.tk{width:330px;left:max(-26px,calc(50% - 640px));top:290px}
+.bas{position:absolute;inset:auto 0 0}
+.bas .ba{width:104%;margin-left:-2%;transform:rotate(-1.6deg)}
+.fo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px 12px;margin-top:-15px;padding:24px 26px 36px;color:var(--creme);background:radial-gradient(rgba(180,234,53,.13) 3.5px,transparent 4px) 0 0/28px 28px #36431d}
+.fo h2{margin:0 0 14px -4px;transform:rotate(-1.6deg)}
+.et{display:inline-block;font:400 17px/1.1 Pochoir,Impact,sans-serif;color:var(--encre);background:var(--creme);border:4px solid var(--encre);padding:8px 11px 7px;box-shadow:0 5px 0 var(--encre);transform:rotate(-2deg)}
+.et i{font-style:normal;white-space:nowrap}
+.bt{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:var(--encre);background:linear-gradient(#ffe875,#ffcf2b 45%,#ffb70f);border:4px solid var(--encre);border-radius:18px;box-shadow:inset 0 3px 0 #fff7c4,inset 0 -6px 0 #dd8a00,0 7px 0 var(--encre);padding:14px 20px 18px;font:700 30px/1.1 Titres,Pochoir,sans-serif}
+.bt small{font:800 16px/1.3 Nunito,sans-serif;color:#5c3200;margin-top:3px}
+.bt:hover{filter:brightness(1.06)}
+.m2 img{width:100%;height:100%;object-fit:cover}
+.m2 div{position:absolute;left:18px;right:18px;bottom:20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.m2 h2{font-size:25px;background:#fff;border:4px solid var(--encre);padding:8px 13px}
+.m2 a{background:var(--encre);color:#fff;padding:12px 14px;font-size:16px}
+.vues{padding:60px 0 70px}
+.vt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:34px}
+.vt h2{font-size:44px}
+.vt p{max-width:520px}
+.ru{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+.ru b{display:block;margin-top:18px;font-size:19px}
+.tel{aspect-ratio:9/16;border:7px solid var(--encre);border-radius:26px;overflow:hidden;background:var(--encre);box-shadow:0 10px 0 rgba(22,12,6,.55)}
+.tel img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.b2{display:inline-block;margin-top:34px;text-decoration:none;font:700 21px/1.1 Titres,Pochoir,sans-serif;color:var(--creme);background:#5a6d29;border:4px solid var(--encre);box-shadow:0 5px 0 var(--encre);padding:14px 22px}
+footer{background:var(--encre);color:var(--creme);padding:44px 0 48px;font-size:16px}
+footer .w{display:flex;flex-wrap:wrap;gap:32px 64px;justify-content:space-between}
+footer h3{font-size:19px;margin-bottom:8px}
+footer a,footer p{display:block;padding:7px 0;color:#d3dfaa}
+@media(max-width:900px){
+.mo{grid-template:auto 300px/repeat(2,minmax(0,1fr))}
+.m1{grid-area:1/1/2/3;padding-top:322px}
+.ecl{width:430px;right:calc(50% - 215px);top:-28px}
+.sol{width:344px;right:calc(50% - 180px);top:14px}
+.tk{width:170px;left:calc(50% - 247px);top:188px}
+.bas{position:relative}
+.m2 h2{font-size:21px}
+.vues{padding:44px 0 50px}
+.vt h2{font-size:32px}
+.ru{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -24px;padding:0 24px 14px}
+.ru>div{flex:0 0 200px;scroll-snap-align:center}
+}
+@media(max-width:600px){
+body{font-size:17px}
+.w{padding:0 18px}
+.haut{padding:16px 18px;gap:10px}
+.haut h1{font-size:26px}
+.haut nav{gap:16px}
+.haut a{font-size:16px}
+.mo{grid-template:auto 300px 300px/minmax(0,1fr)}
+.m1{grid-area:auto}
+.m2 img{object-position:50% 30%}
+.ba{height:24px}
+.fo{margin-top:-13px;padding:16px 18px 32px}
+.fo>*{width:100%}
+.tt{font-size:clamp(50px,15.4vw,78px)}
+.fo h2{margin-left:-2px}
+.et{font-size:20px}
+.bt{font-size:26px;padding:14px 12px 18px}
+.ru{margin:0 -18px;padding:0 18px 14px}
+footer .w{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<header class="haut">
+  <h1>Zyouk studio</h1>
+  <nav><a class="f" href="#en" hreflang="en">English</a><a class="e" href="#fr" hreflang="fr">Français</a><a href="mailto:contact.troopero@gmail.com">Contact</a></nav>
+</header>
+<main>
+  <div class="mo">
+    <section class="m1">
+      <svg class="ecl" viewBox="-105 -105 210 210" aria-hidden="true"><polygon points="84,8 61,18 64,32 51,39 46,51 33,55 27,71 11,63 -1,90 -12,63 -37,92 -34,54 -66,71 -51,38 -77,38 -62,17 -72,6 -64,-6 -65,-19 -57,-29 -60,-46 -43,-48 -46,-76 -23,-60 -17,-97 0,-64 19,-96 24,-60 46,-74 43,-47 59,-44 58,-28 66,-18 64,-5" fill="#fff3cf" stroke="#160c06" stroke-width="3" stroke-linejoin="round"/></svg>
+      <picture class="tk"><source srcset="accueil/tank.avif" type="image/avif"><img src="accueil/tank.webp" alt="" width="480" height="485"></picture>
+      <picture class="sol"><source srcset="accueil/soldat.avif" type="image/avif"><img src="accueil/soldat.webp" alt="" width="800" height="802" fetchpriority="high"></picture>
+      <div class="bas"><div class="ba"></div><div class="fo">
+        <div><h2 class="tt">TROOPERO</h2><p class="et"><span class="f">Bouge pour esquiver. <i>Arrête-toi pour tirer.</i></span><span class="e">Move to dodge. <i>Stop to shoot.</i></span></p></div>
+        <!-- Le jour de la sortie : « Télécharger / Gratuit, sur Google Play » et « Download / Free, on Google Play ». -->
+        <a class="bt" href="https://play.google.com/store/apps/details?id=com.zyoukstudio.troopero"><span class="f">Préinscris-toi</span><span class="e">Pre-register</span><small><span class="f">200 uranium offerts, sur Google Play</span><span class="e">200 free uranium, on Google Play</span></small></a>
+      </div></div>
+    </section>
+    <section class="m2"><picture><source srcset="accueil/mergeosaur.avif" type="image/avif"><img src="accueil/mergeosaur.webp" alt="" width="512" height="512"></picture><div><h2>Mergeosaur</h2><a class="f" href="mergeosaur/#fr">Confidentialité</a><a class="e" href="mergeosaur/">Privacy</a></div></section>
+    <section class="m2"><picture><source srcset="accueil/tribosaur.avif" type="image/avif"><img src="accueil/tribosaur.webp" alt="" width="512" height="512"></picture><div><h2>Tribosaur: Idle Stone Age</h2><a href="tribosaur/"><span class="f">Confidentialité</span><span class="e">Privacy (French)</span></a></div></section>
+  </div>
+  <section class="vues"><div class="w">
+    <div class="vt"><h2><span class="f">Troopero en 5 images</span><span class="e">Troopero in 5 pictures</span></h2><p><span class="f">30 îles à reprendre, d'une seule main et même sans réseau. Gratuit, sans loot box. Android dès la sortie, iPhone plus tard.</span><span class="e">30 islands to take back, one-handed and even offline. Free, no loot boxes. Android at launch, iPhone later.</span> <a href="https://lezoms.github.io/troopero-legal/cadeau-preinscription/"><span class="f">Conditions du cadeau</span><span class="e">Gift terms</span></a></p></div>
+    <div class="ru">
+        <div><div class="tel"><picture class="f"><source srcset="accueil/fr-tank.avif" type="image/avif"><img src="accueil/fr-tank.webp" alt="Le tank tire sur des slimes et des gobelins" width="440" height="782" loading="lazy" decoding="async"></picture><picture class="e"><source srcset="accueil/en-tank.avif" type="image/avif"><img src="accueil/en-tank.webp" alt="The tank fires at slimes and goblins" width="440" height="782" loading="lazy" decoding="async"></picture></div><b><span class="f">Appelle le tank</span><span class="e">Call the tank</span></b></div>
+        <div><div class="tel"><picture class="f"><source srcset="accueil/fr-choix.avif" type="image/avif"><img src="accueil/fr-choix.webp" alt="Le choix d'une amélioration au niveau 7" width="440" height="782" loading="lazy" decoding="async"></picture><picture class="e"><source srcset="accueil/en-choix.avif" type="image/avif"><img src="accueil/en-choix.webp" alt="Choosing an upgrade at level 7" width="440" height="782" loading="lazy" decoding="async"></picture></div><b><span class="f">Améliore-toi</span><span class="e">Power up</span></b></div>
+        <div><div class="tel"><picture class="f"><source srcset="accueil/fr-boss.avif" type="image/avif"><img src="accueil/fr-boss.webp" alt="Combat contre le corsaire d'os" width="440" height="782" loading="lazy" decoding="async"></picture><picture class="e"><source srcset="accueil/en-boss.avif" type="image/avif"><img src="accueil/en-boss.webp" alt="Fighting the Bone Corsair" width="440" height="782" loading="lazy" decoding="async"></picture></div><b><span class="f">Bats les boss</span><span class="e">Beat the bosses</span></b></div>
+        <div><div class="tel"><picture class="f"><source srcset="accueil/fr-glace.avif" type="image/avif"><img src="accueil/fr-glace.webp" alt="Combat sur l'île de glace" width="440" height="782" loading="lazy" decoding="async"></picture><picture class="e"><source srcset="accueil/en-glace.avif" type="image/avif"><img src="accueil/en-glace.webp" alt="Fighting on the ice island" width="440" height="782" loading="lazy" decoding="async"></picture></div><b><span class="f">Joue hors ligne</span><span class="e">Play offline</span></b></div>
+        <div><div class="tel"><picture class="f"><source srcset="accueil/fr-raid.avif" type="image/avif"><img src="accueil/fr-raid.webp" alt="Raid contre le dragonnet des flammes" width="440" height="782" loading="lazy" decoding="async"></picture><picture class="e"><source srcset="accueil/en-raid.avif" type="image/avif"><img src="accueil/en-raid.webp" alt="Raid against the Flame Dragonling" width="440" height="782" loading="lazy" decoding="async"></picture></div><b><span class="f">Raids de clan</span><span class="e">Clan raids</span></b></div>
+    </div>
+    <a class="b2" href="https://www.youtube.com/watch?v=Wch-yPI4NQY"><span class="f">Voir la bande-annonce</span><span class="e">Watch the trailer</span></a>
+  </div></section>
+</main>
+<footer><div class="w">
+  <div><h3>Troopero</h3><a href="https://lezoms.github.io/troopero-legal/confidentialite/"><span class="f">Confidentialité</span><span class="e">Privacy</span></a><a href="https://lezoms.github.io/troopero-legal/conditions/"><span class="f">Conditions</span><span class="e">Terms</span></a><a href="https://lezoms.github.io/troopero-legal/reglement/"><span class="f">Règlement</span><span class="e">Rules</span></a><a href="https://lezoms.github.io/troopero-legal/supprimer-compte/"><span class="f">Supprimer mon compte</span><span class="e">Delete my account</span></a></div>
+  <div><h3>Zyouk studio</h3><a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a><a href="https://lezoms.github.io/troopero-legal/mentions-legales/"><span class="f">Mentions légales</span><span class="e">Legal notice</span></a><p><span class="f">Google Play est une marque de Google LLC.</span><span class="e">Google Play is a trademark of Google LLC.</span></p></div>
+</div></footer>
+</body>
 </html>
