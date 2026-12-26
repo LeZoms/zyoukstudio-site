@@ -26,6 +26,8 @@
     </style>
   </head>
   <body>
+    <p lang="en"><a href="#en">English version</a></p>
+    <div id="fr">
     <h1>Informations légales du jeu « Stone War : Survival game »</h1>
     <nav aria-label="Sommaire">
       <a href="#cgu">Conditions générales d’utilisation (CGU)</a>
@@ -65,7 +67,7 @@
     <p>Ces conditions sont soumises au droit français. Si tu résides dans un autre pays de l’Union européenne, tu gardes la protection des règles impératives de ton pays. En cas de désaccord, écris-nous d’abord : nous chercherons une solution à l’amiable.</p>
 
     <h2 id="confidentialite">Politique de confidentialité</h2>
-    <p>Dernière mise à jour : 25 décembre 2026. Le jeu utilise le moins de données possible. Cette page dit lesquelles, pourquoi, avec qui elles sont partagées et comment exercer tes droits.</p>
+    <p>Dernière mise à jour : 26 décembre 2026. Le jeu utilise le moins de données possible. Cette page dit lesquelles, pourquoi, avec qui elles sont partagées et comment exercer tes droits.</p>
     <h3>1. Qui est responsable</h3>
     <p>Le responsable du traitement est Ramzy ZEROUK EI (Zyouk studio), en France. Ses coordonnées complètes sont dans les <a href="#mentions">mentions légales</a>. Pour toute question sur tes données : <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>.</p>
     <h3>2. Les données utilisées</h3>
@@ -75,7 +77,7 @@
       <li><strong>Classements</strong> : ils utilisent ton compte Google Play Jeux. Ton pseudo, ton avatar et tes scores y sont visibles par les autres joueurs, selon les réglages de ton profil Google Play Jeux. C’est aussi là que tu peux supprimer tes données de jeu.</li>
       <li><strong>Publicités</strong> : elles sont fournies par Google AdMob, qui reçoit l’identifiant publicitaire et d’autres identifiants de l’appareil, son adresse IP (elle donne une position approximative), tes actions dans le jeu et sur les publicités, et des informations techniques comme les plantages. Google s’en sert pour la publicité, les statistiques et la lutte contre la fraude. Dans l’Union européenne, au Royaume-Uni et en Suisse, une fenêtre te demande d’abord si tu acceptes les publicités personnalisées. Tu peux changer d’avis dans les réglages. Détails : <a href="https://policies.google.com/technologies/partner-sites?hl=fr" target="_blank" rel="noopener">comment Google utilise les données des applications partenaires</a>.</li>
       <li><strong>Achats</strong> : Google Play traite le paiement. Nous ne voyons jamais ta carte ni tes coordonnées bancaires, seulement une preuve d’achat (numéro de commande, article).</li>
-      <li><strong>Tes messages</strong> : « Signaler un bug » et « Renoncer à un achat ici » ouvrent ton application d’e-mail avec un message déjà préparé. Rien ne part tant que tu ne l’envoies pas toi-même, et tu peux tout y modifier. Nous recevons alors ton adresse e-mail et ce que contient le message : pour un bug, la version du jeu, le monde choisi, la taille de l’écran, le modèle et la version de ton appareil ; pour un achat, ton nom, l’article, la date et le numéro de commande.</li>
+      <li><strong>Tes messages</strong> : « Signaler un bug » et « Renoncer à un achat ici » ouvrent ton application d’e-mail avec un message déjà préparé. Rien ne part tant que tu ne l’envoies pas toi-même, et tu peux tout y modifier. Nous recevons alors ton adresse e-mail et ce que contient le message : pour un bug, la version du jeu, la langue, le monde choisi, la taille de l’écran, le modèle et la version de ton appareil ; pour un achat, ton nom, l’article, la date et le numéro de commande.</li>
     </ul>
     <p>Le nom de joueur est facultatif et tu peux y mettre ce que tu veux. Pour jouer, tu n’as à donner ni ton vrai nom, ni ton adresse e-mail, ni ta position, et le jeu n’utilise aucun outil de mesure d’audience.</p>
     <h3>3. Pourquoi, et sur quelle base (RGPD)</h3>
@@ -123,7 +125,7 @@
     </ul>
     <p>Le remboursement arrive au plus tard 14 jours après ta demande, par le moyen de paiement que tu as utilisé. L’or remboursé, ou « Sans pub », peut alors être retiré du jeu. Tu peux aussi passer par <a href="https://support.google.com/googleplay/answer/7659581?hl=fr" target="_blank" rel="noopener">le remboursement de Google Play</a>.</p>
     <h3 id="retractation">Renoncer à un achat ici</h3>
-    <form id="withdraw">
+    <form>
       <label>Ton nom<input name="name" autocomplete="name" required /></label>
       <label>Ton adresse e-mail, pour l’accusé de réception<input name="mail" type="email" autocomplete="email" required /></label>
       <label>L’achat
@@ -138,23 +140,11 @@
       <label>Le numéro de commande, sur le reçu de Google Play<input name="order" placeholder="GPA.…" required /></label>
       <button>Confirmer la rétractation</button>
     </form>
-    <div id="declared" role="status" hidden>
+    <div role="status" hidden>
       <p><strong>Dernière étape : envoie le message qui vient de s’ouvrir dans ton application d’e-mail.</strong> Si rien ne s’est ouvert, copie ce texte et envoie-le à <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a> :</p>
       <pre class="box"></pre>
     </div>
     <p>Nous te répondons par e-mail avec un accusé de réception qui reprend ta demande, sa date et son heure. Tu peux aussi écrire directement à <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>, avec tes propres mots.</p>
-    <script>
-      document.getElementById('withdraw').addEventListener('submit', (event) => {
-        event.preventDefault()
-        const { name, mail, item, date, order } = Object.fromEntries(new FormData(event.target))
-        const text = `Bonjour,\r\n\r\nJe vous notifie ma rétractation du contrat portant sur l’achat ci-dessous, dans le jeu Stone War : Survival game.\r\n\r\nAchat : ${item}\r\nDate de l’achat : ${date.split('-').reverse().join('/')}\r\nNuméro de commande : ${order}\r\nNom : ${name}\r\nE-mail pour l’accusé de réception : ${mail}\r\nDemande préparée le ${new Date().toLocaleString('fr-FR')}`
-        const declared = document.getElementById('declared')
-        declared.querySelector('pre').textContent = text
-        declared.hidden = false
-        declared.scrollIntoView({ block: 'center' })
-        location.href = `mailto:contact.troopero@gmail.com?subject=${encodeURIComponent('Rétractation, Stone War')}&body=${encodeURIComponent(text)}`
-      })
-    </script>
     <h3>5. Garanties légales</h3>
     <p>L’éditeur, Ramzy ZEROUK EI (Zyouk studio), répond de ces garanties. Pour les faire jouer, écris à <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a> ou à l’adresse des <a href="#mentions">mentions légales</a>. Les mises à jour nécessaires au bon fonctionnement sont gratuites, pendant au moins les deux ans de la garantie. Voici le texte prévu par la loi :</p>
     <div class="box">
@@ -195,7 +185,7 @@
       <li>Ambiances : AugustSandberg et Fission9 (Freesound), LokiF et JaggedStone (OpenGameArt), licence CC0 ; <a href="https://github.com/remvze/moodist" target="_blank" rel="noopener">Moodist</a>, sons sous licence Pixabay ou CC0.</li>
       <li>Moteur 3D : <a href="https://threejs.org/" target="_blank" rel="noopener">three.js</a>, licence MIT.</li>
       <li>Application : Capacitor et son module AdMob, licence MIT ; module d’achats de Capgo, licence MPL 2.0, dont le <a href="https://github.com/Cap-go/capacitor-native-purchases" target="_blank" rel="noopener">code source est public</a> ; bibliothèques Android, <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener">licence Apache 2.0</a>.</li>
-      <li>Polices : Kanit et Inter, licence SIL Open Font License 1.1.</li>
+      <li>Polices : Kanit, Inter, M PLUS Rounded 1c (japonais), Jua (coréen) et Chiron GoRound TC (chinois), licence SIL Open Font License 1.1.</li>
     </ul>
     <details>
       <summary>Texte de la licence MIT</summary>
@@ -226,6 +216,9 @@ THE SOFTWARE.</pre>
       <summary>Texte de la licence des polices</summary>
       <pre lang="en">Copyright 2016 The Inter Project Authors
 Copyright 2020 The Kanit Project Authors (https://github.com/cadsondemak/kanit)
+Copyright 2016 The Rounded M+ Project Authors
+Copyright 2018 The Jua Project Authors
+Copyright 2025 The Chiron GoRound TC Project Authors (https://github.com/chiron-fonts/chiron-go-round-tc)
 
 SIL Open Font License 1.1
 
@@ -279,5 +272,167 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.</pre>
     </details>
+    </div>
+    <div id="en" lang="en">
+    <h1>Legal information for the game “Stone War: Survival game”</h1>
+    <p>This is a translation of the French page above. If the two differ, the French version applies, unless the law of your country gives you more protection.</p>
+    <nav aria-label="Contents">
+      <a href="#terms">Terms of use</a>
+      <a href="#privacy">Privacy policy</a>
+      <a href="#sales">Terms of sale</a>
+      <a href="#withdrawal">Withdraw from a purchase here</a>
+      <a href="#notice">Legal notice and credits</a>
+    </nav>
+
+    <h2 id="terms">Terms of use</h2>
+    <p>Last updated: 24 December 2026.</p>
+    <h3>1. Purpose</h3>
+    <p>These terms govern the use of the game “Stone War: Survival game”, published by Zyouk studio, the trade name of Ramzy ZEROUK EI (“the publisher”). By playing the game, you accept these terms. If you do not accept them, do not use the game.</p>
+    <h3>2. Access to the game</h3>
+    <p>The game is free and does not require an account. It can be played offline, except for the Daily Challenge, the Great Hunt, the daily gift and the leaderboards. You must be at least 16 years old. If you are a minor, ask a parent or your legal guardian for permission before playing and before any purchase.</p>
+    <h3>3. Licence</h3>
+    <p>You may use the game for your own personal, non-commercial use. This right is neither exclusive nor transferable. The game, its images, models, sounds and code remain the property of the publisher or of their authors. Copying, reselling or modifying them without permission is forbidden, except where the law allows it.</p>
+    <h3>4. Rules of conduct</h3>
+    <ul>
+      <li>Do not cheat: no third-party software, bots or modified saves to distort the leaderboards.</li>
+      <li>Do not try to disrupt the game or its services.</li>
+      <li>Do not use the game in any way that breaks the law.</li>
+    </ul>
+    <h3>5. Virtual currencies</h3>
+    <p>Flint and gold are game items. They can only be used in the game: they cannot be exchanged for money, sold or transferred to another player. This does not affect your rights over gold you have bought: see the <a href="#withdrawal">right of withdrawal</a> and the guarantee, in the terms of sale.</p>
+    <h3>6. Progress</h3>
+    <p>Your progress is kept on your device. It may be lost if you clear the app’s data, uninstall it or change devices. The publisher cannot recover it.</p>
+    <h3>7. How the game is funded</h3>
+    <p>The game is free because it shows ads and offers purchases. When an ad is shown, Google AdMob pays the publisher, and data from your device is used to choose and count it: this is what you give in exchange for a free game. A personalised ad usually earns more, but you can refuse it and still play. Details are in the <a href="#privacy">privacy policy</a>.</p>
+    <h3>8. Changes, bugs and availability</h3>
+    <p>The publisher may update the game to fix bugs, balance it, add content or comply with the law, at no cost to you. An update never takes away the gold, skins or “No Ads” that you have bought. If it causes you real inconvenience, the law allows you to end the contract.</p>
+    <p>If the game had to shut down, we would announce it in the game at least 30 days in advance, and gold would no longer be sold from that announcement on.</p>
+    <p>The publisher does its best to keep the game running, but a failure is always possible. To report one: Settings, then “Report a bug”. Nothing in these terms reduces the rights that the law grants to consumers.</p>
+    <h3>9. Changes to these terms</h3>
+    <p>These terms may change. The current version is always available from the game’s settings, and any major change will be announced in the game. A purchase remains subject to the terms in force on the day you made it.</p>
+    <h3>10. Governing law</h3>
+    <p>These terms are governed by French law. If you live in another country of the European Union, you keep the protection of the mandatory rules of your country. If there is a disagreement, write to us first: we will look for an amicable solution.</p>
+
+    <h2 id="privacy">Privacy policy</h2>
+    <p>Last updated: 26 December 2026. The game uses as little data as possible. This page explains which data, why, with whom it is shared and how to exercise your rights.</p>
+    <h3>1. Who is responsible</h3>
+    <p>The data controller is Ramzy ZEROUK EI (Zyouk studio), in France. Full contact details are in the <a href="#notice">legal notice</a>. For any question about your data: <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>.</p>
+    <h3>2. The data used</h3>
+    <ul>
+      <li><strong>Your progress</strong> (currencies, upgrades, records, achievements, gifts), the portrait and player name you choose, and your settings are saved on your device. They are not sent to us. If your phone’s backup is turned on, Android may keep a copy in your Google account.</li>
+      <li><strong>Server time</strong>: to change the daily challenge and the daily gift at the same moment for everyone, the game asks a Google server for the time when you open it or come back to it. Google then receives the IP address and technical information about your device (model, Android version), as with any Internet connection. Your progress is not sent.</li>
+      <li><strong>Leaderboards</strong>: they use your Google Play Games account. Your nickname, avatar and scores are visible there to other players, depending on your Google Play Games profile settings. That is also where you can delete your game data.</li>
+      <li><strong>Ads</strong>: they are provided by Google AdMob, which receives the advertising ID and other device identifiers, the IP address (which gives an approximate location), your actions in the game and on ads, and technical information such as crashes. Google uses them for advertising, statistics and fraud prevention. In the European Union, the United Kingdom and Switzerland, a window first asks whether you accept personalised ads. You can change your mind in the settings. Details: <a href="https://policies.google.com/technologies/partner-sites?hl=en" target="_blank" rel="noopener">how Google uses data from partner apps</a>.</li>
+      <li><strong>Purchases</strong>: Google Play processes the payment. We never see your card or bank details, only a proof of purchase (order number, item).</li>
+      <li><strong>Your messages</strong>: “Report a bug” and “Withdraw from a purchase here” open your e-mail app with a message already prepared. Nothing is sent until you send it yourself, and you can edit all of it. We then receive your e-mail address and what the message contains: for a bug, the game version, the language, the selected world, the screen size, and the model and version of your device; for a purchase, your name, the item, the date and the order number.</li>
+    </ul>
+    <p>The player name is optional and you can enter whatever you like. To play, you do not have to give your real name, your e-mail address or your location, and the game uses no audience measurement tool.</p>
+    <h3>3. Why, and on what basis (GDPR)</h3>
+    <ul>
+      <li>Running the game, the leaderboards and purchases: performance of the contract (Art. 6(1)(b)).</li>
+      <li>Giving everyone the same challenge and preventing cheating: legitimate interest (Art. 6(1)(f)).</li>
+      <li>Answering your messages and fixing bugs: legitimate interest (Art. 6(1)(f)).</li>
+      <li>Handling a withdrawal or a complaint about a purchase: legal obligation (Art. 6(1)(c)).</li>
+      <li>Personalised ads: your consent (Art. 6(1)(a)), which you can withdraw at any time.</li>
+      <li>Keeping proofs of purchase: accounting obligation (Art. 6(1)(c)).</li>
+    </ul>
+    <p>We do not sell your data.</p>
+    <h3>4. Who it is shared with</h3>
+    <p>Only with Google: server time, Google Play Games, AdMob, Google Play, and Gmail for the messages you send us. Google may process data outside the European Union, in particular in the United States. These transfers are covered by the EU–US Data Privacy Framework or by the European Commission’s standard contractual clauses.</p>
+    <h3>5. For how long</h3>
+    <ul>
+      <li>Progress: until you uninstall the game.</li>
+      <li>Leaderboard scores: as long as they remain in your Google Play Games account.</li>
+      <li>Bug reports: the time needed to fix them, one year at most.</li>
+      <li>Withdrawals and complaints: 5 years, the period during which legal action remains possible.</li>
+      <li>Proofs of purchase: 10 years (Article L123-22 of the French Commercial Code).</li>
+    </ul>
+    <h3>6. Children</h3>
+    <p>The game is not intended for anyone under 16. We do not knowingly collect data about them. If you think someone under 16 has sent us data, write to us and we will delete it.</p>
+    <h3>7. Your rights</h3>
+    <p>You can ask to access, correct, delete or transfer your data, or to restrict its processing, object to processing based on legitimate interest, and withdraw your consent. Write to <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>; we reply within one month. You can also file a complaint with the <a href="https://www.cnil.fr/en" target="_blank" rel="noopener">CNIL</a>, the French data protection authority (3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07), or with the authority of your country.</p>
+    <h3>8. Security and changes</h3>
+    <p>Exchanges with Google’s services are encrypted (HTTPS). This page will be updated when the game changes. If there is a major change, the game will let you know.</p>
+
+    <h2 id="sales">Terms of sale</h2>
+    <p>Last updated: 25 December 2026.</p>
+    <h3>1. What is sold</h3>
+    <p>Packs of gold, a virtual currency that can only be used in the game, and “No Ads”, a one-time purchase that removes the ads between two runs. Videos you choose to watch for a bonus are still offered. The content and the price, including all taxes, are shown before each purchase. Every world can be reached without paying. No purchase depends on chance.</p>
+    <p>Gold can also be earned by playing. It buys flint, skins and some upgrades. To know what a price in gold means in real money, use the rate of the smallest pack: €0.99 for 10 gold in France, or about €0.10 for 1 gold. The shop shows this amount under each price in gold.</p>
+    <h3>2. Seller and payment</h3>
+    <p>Google Play collects the payment, under its own terms, and sends you a receipt by e-mail. The publisher does not receive your bank details. In the European Economic Area and the United Kingdom, Google Play is the seller until 28 February 2027; from 1 March 2027, the seller is the publisher, Ramzy ZEROUK EI (Zyouk studio). In both cases, you can contact us about any purchase made in the game: our contact details are in the <a href="#notice">legal notice</a>.</p>
+    <p>If you are a minor, ask a parent for permission before each purchase. Parents can require a password or their approval for purchases, in the Play Store settings and in the Google Family Link app.</p>
+    <h3>3. Delivery</h3>
+    <p>The gold is added to your purse, or the ads between two runs are removed, as soon as the store confirms the purchase. If nothing happens within an hour, write to <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>.</p>
+    <h3>4. Right of withdrawal</h3>
+    <p>You have 14 days after a purchase to withdraw from it, without giving a reason and at no cost. The game never asks you to give up this right.</p>
+    <ul>
+      <li><strong>Gold pack</strong>: you are refunded for the gold you have not spent. If you have spent part of it, the refund is reduced in proportion.</li>
+      <li><strong>“No Ads”</strong>: you are refunded in full.</li>
+    </ul>
+    <p>The refund arrives no later than 14 days after your request, through the payment method you used. The refunded gold, or “No Ads”, may then be removed from the game. You can also use <a href="https://support.google.com/googleplay/answer/7659581?hl=en" target="_blank" rel="noopener">Google Play refunds</a>.</p>
+    <h3 id="withdrawal">Withdraw from a purchase here</h3>
+    <form>
+      <label>Your name<input name="name" autocomplete="name" required /></label>
+      <label>Your e-mail address, for the acknowledgement of receipt<input name="mail" type="email" autocomplete="email" required /></label>
+      <label>The purchase
+        <select name="item">
+          <option>Handful of Gold (10 gold)</option>
+          <option>Bag of Gold (60 gold)</option>
+          <option>Chest of Gold (150 gold)</option>
+          <option>No Ads</option>
+        </select>
+      </label>
+      <label>The date of the purchase<input name="date" type="date" required /></label>
+      <label>The order number, on the Google Play receipt<input name="order" placeholder="GPA.…" required /></label>
+      <button>Confirm withdrawal</button>
+    </form>
+    <div role="status" hidden>
+      <p><strong>Last step: send the message that has just opened in your e-mail app.</strong> If nothing opened, copy this text and send it to <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>:</p>
+      <pre class="box"></pre>
+    </div>
+    <p>We reply by e-mail with an acknowledgement of receipt that includes your request, its date and its time. You can also write directly to <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>, in your own words.</p>
+    <h3>5. Legal guarantees</h3>
+    <p>The publisher, Ramzy ZEROUK EI (Zyouk studio), is liable for these guarantees. To use them, write to <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a> or to the address in the <a href="#notice">legal notice</a>. The updates needed for the game to work properly are free, for at least the two years of the guarantee. Here is a translation of the text provided by French law:</p>
+    <div class="box">
+      <p>The consumer has a period of two years from the supply of the digital content or digital service to obtain implementation of the legal guarantee of conformity if a lack of conformity appears. For a period of one year from the date of supply, the consumer is only required to establish the existence of the lack of conformity and not the date on which it appeared.</p>
+      <p>The legal guarantee of conformity entails the obligation to provide all updates necessary to maintain the conformity of the digital content or digital service.</p>
+      <p>The legal guarantee of conformity entitles the consumer to have the digital content or digital service brought into conformity without undue delay following their request, free of charge and without major inconvenience to them.</p>
+      <p>The consumer may obtain a price reduction while keeping the digital content or digital service, or may end the contract and receive a full refund in exchange for giving up the digital content or digital service, if:</p>
+      <p>1. The trader refuses to bring the digital content or digital service into conformity;</p>
+      <p>2. Bringing the digital content or digital service into conformity is unjustifiably delayed;</p>
+      <p>3. The digital content or digital service cannot be brought into conformity without costs imposed on the consumer;</p>
+      <p>4. Bringing the digital content or digital service into conformity causes major inconvenience to the consumer;</p>
+      <p>5. The lack of conformity of the digital content or digital service persists despite the trader’s unsuccessful attempt to bring it into conformity.</p>
+      <p>The consumer is also entitled to a price reduction or to termination of the contract where the lack of conformity is so serious that it justifies an immediate price reduction or termination. The consumer is then not required to first request that the digital content or digital service be brought into conformity.</p>
+      <p>Where the lack of conformity is minor, the consumer is entitled to cancel the contract only if the contract does not provide for payment of a price.</p>
+      <p>Any period during which the digital content or digital service is unavailable in order to be brought back into conformity suspends the remaining guarantee until the digital content or digital service is again supplied in conformity.</p>
+      <p>The rights mentioned above result from the application of Articles L. 224-25-1 to L. 224-25-31 of the French Consumer Code.</p>
+      <p>A trader who obstructs the implementation of the legal guarantee of conformity in bad faith is liable to a civil fine of up to 300,000 euros, which may be increased to 10% of average annual turnover (Article L. 242-18-1 of the French Consumer Code).</p>
+      <p>The consumer also benefits from the legal guarantee against hidden defects under Articles 1641 to 1649 of the French Civil Code, for a period of two years from the discovery of the defect. This guarantee entitles the consumer to a price reduction if the digital content or digital service is kept, or to a full refund in exchange for giving up the digital content or digital service.</p>
+    </div>
+    <h3>6. Mediation</h3>
+    <p>If a written complaint is not resolved, you can refer the matter free of charge, within one year, to the consumer mediator: CM2C (Centre de la Médiation de la Consommation de Conciliateurs de Justice), 49 rue de Ponthieu, 75008 Paris, France, <a href="https://www.cm2c.net" target="_blank" rel="noopener">www.cm2c.net</a>.</p>
+
+    <h2 id="notice">Legal notice and credits</h2>
+    <p>The publisher’s address, registration number, phone number and host, as well as the credits and licences, are the same in both languages: <a href="#mentions">see the legal notice</a>. The publisher is a sole trader registered in France; VAT not applicable, Article 293 B of the French General Tax Code. E-mail: <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>.</p>
+    </div>
+    <script>
+      const TEXTS = {
+        fr: ['Rétractation, Stone War', (d, date) => `Bonjour,\r\n\r\nJe vous notifie ma rétractation du contrat portant sur l’achat ci-dessous, dans le jeu Stone War : Survival game.\r\n\r\nAchat : ${d.item}\r\nDate de l’achat : ${date}\r\nNuméro de commande : ${d.order}\r\nNom : ${d.name}\r\nE-mail pour l’accusé de réception : ${d.mail}\r\nDemande préparée le ${new Date().toLocaleString('fr-FR')}`],
+        en: ['Withdrawal, Stone War', (d) => `Hello,\r\n\r\nI hereby give notice that I withdraw from my contract for the purchase below, in the game Stone War: Survival game.\r\n\r\nPurchase: ${d.item}\r\nDate of purchase: ${d.date}\r\nOrder number: ${d.order}\r\nName: ${d.name}\r\nE-mail for the acknowledgement of receipt: ${d.mail}\r\nRequest prepared on ${new Date().toLocaleString('en-GB')}`],
+      }
+      for (const form of document.forms) form.addEventListener('submit', (event) => {
+        event.preventDefault()
+        const data = Object.fromEntries(new FormData(form))
+        const [subject, write] = TEXTS[form.closest('[lang=en]') ? 'en' : 'fr']
+        const text = write(data, data.date.split('-').reverse().join('/'))
+        const declared = form.nextElementSibling
+        declared.querySelector('pre').textContent = text
+        declared.hidden = false
+        declared.scrollIntoView({ block: 'center' })
+        location.href = `mailto:contact.troopero@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`
+      })
+    </script>
   </body>
 </html>
